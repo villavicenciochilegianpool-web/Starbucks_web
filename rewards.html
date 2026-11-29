@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Rewards</title>
+    <link rel="stylesheet" href="css/rewards.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+   
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/funciones-compartidas.css">
+
+<style id="starbucks-header-icon-fix">
+/* Correccion global: header fijo pegado al borde superior */
+header { margin: 0 !important; padding: 0 !important; }
+.header { position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; margin: 0 !important; z-index: 10000 !important; }
+/* Asegura que Material Symbols muestre el glifo y no su nombre */
+.material-symbols-outlined { font-family: 'Material Symbols Outlined' !important; font-weight: normal; font-style: normal; font-size: 24px; line-height: 1; letter-spacing: normal; text-transform: none; display: inline-block; white-space: nowrap; word-wrap: normal; direction: ltr; -webkit-font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased; font-feature-settings: 'liga'; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+</style>
+
+</head>
+
+<header>
+    <div class="header">
+
+        <div class="escritorio">
+            <nav class="parte1header">
+                <a href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="" class="logo"></a>
+                <a href="menu.html" class="a">Menu</a>
+                <a href="rewards.html" class="a">Rewards</a>
+                <a href="tiendas.html" class="a">Tiendas</a>
+                <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></a>
+            </nav>
+            
+            <nav class="parte2header">
+                <div class="bottondireccion">
+                <a href="COMPRA.html" class="selectbotton" >Seleciona tu dirección</a>
+                <a href="" style="color: white;"></a>
+                </div>
+                <a href="iniciarseccion.html" class="inicioseccion">Iniciar sección</a>
+                <a href="carrito.html" style="color: white;"><span class="material-symbols-outlined">shopping_cart_checkout</span></a>
+            </nav>
+        </div>
+
+        <div class="celular">
+            <nav class="parte1celular">
+                <a href="" style="color: white;"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-680v-80h720v80H120Zm0 480v-80h720v80H120Zm0-240v-80h720v80H120Z"/></svg></a>
+                <a href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="" class="logo"></a>
+            
+            </nav>
+            <nav class="parte2celular">
+                
+                <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></a>
+                <a href="carrito.html" style="color: white;"><span class="material-symbols-outlined">shopping_cart_checkout</span></a>   
+           </nav>
+        </div> 
+        <div class="direccioncelular">
+        <nav class="parte3celular">
+            <a href="COMPRA.html">Selecciona tu dirección</a>
+            <span>⌄</span>
+        </nav>
+    </div>
+    </div>
+    
+</header>
+
+<body>
+  <div class="top-line"></div>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">STARBUCKS REWARDS</span>
+        <h1>Estrellas en la palma de tus manos</h1>
+        <p>Disfruta de todos los beneficios que tiene Starbucks Rewards</p>
+        <a class="btn-primary" href="#registro">Quiero ser miembro</a>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de bebidas">
+        <div class="art-circle">
+          <img src="img/Rewars/se_parte_de_starbucks.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- LO QUE TIENES QUE SABER: slider -->
+    <section class="know container">
+      <div class="know-intro">
+        <h2>Lo que tienes que saber sobre Starbucks</h2>
+        <p>Mira cómo funciona nuestro programa</p>
+        <div class="slider-controls">
+          <button class="round-btn light" id="knowPrev" aria-label="Anterior">‹</button>
+          <button class="round-btn" id="knowNext" aria-label="Siguiente">›</button>
+        </div>
+        <div class="slider-dots" id="knowDots" aria-label="Páginas del carrusel"></div>
+      </div>
+      <div class="know-window">
+        <div class="know-track" id="knowTrack">
+          <article class="know-card">
+            <h3>Acumula estrellas</h3>
+            <p>Tus estrellas te sirven para adquirir tus bebidas y alimentos favoritos y crear experiencias únicas.</p>
+            <div class="mini-art"><img src="img/Rewars/rewards-acumula_estrellas.png" alt=""></div>
+          </article>
+          <article class="know-card">
+            <h3>Eventos exclusivos para miembros Rewards</h3>
+            <p>Vive experiencias inolvidables y sé parte de nuestra comunidad.</p>
+            <div class="mini-art"><img src="img/Rewars/rewards-eventos_exclusivos.png" alt=""></div>
+          </article>
+          <article class="know-card">
+            <h3>Te regalamos beneficios únicos</h3>
+            <p>Celebra tu mes de cumpleaños con nosotros y disfruta de tu bebida favorita.</p>
+            <div class="mini-art"><img src="img/Rewars/rewards-beneficios_unicos.png" alt=""></div>
+          </article>
+          <article class="know-card">
+            <h3>Paga con Starbucks Card y gana el doble de estrellas</h3>
+            <p>Recarga y utiliza tu Starbucks Card y acumula el doble de estrellas.</p>
+            <div class="mini-art"><img src="img/Rewars/rewards-gana_doble_estrellas.png" alt=""></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REWARDS FLIP CARDS -->
+    <section class="rewards">
+      <div class="section-heading">
+        <h2>Disfruta lo mejor de Starbucks Rewards</h2>
+        <p>Explora todas las recompensas y beneficios que tenemos para ti.</p>
+      </div>
+      <div class="reward-grid container">
+        <article class="flip-card dark-card" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <h3>Descubre lo que puedes disfrutar con tus estrellas</h3>
+              <p>Mientras más acumules, más recompensas ganarás.</p>
+              <div class="reward-art"><img src="img/Rewars/rewards-acumula_estrellas.png" alt=""></div>
+              <button class="plus-btn" aria-label="Ver recompensas">+</button>
+            </div>
+            <div class="flip-back">
+              <h3>Canjea tus estrellas</h3>
+              <ul class="reward-list">
+                <li><b>50 ★</b><span>Un antojo para empezar el día</span><em><img src="img/Rewars/descubre/rewards-benefits-01.png" alt=""></em></li>
+                <li><b>100 ★</b><span>Tu bebida favorita</span><em><img src="img/Rewars/descubre/rewards-benefits-02.png" alt=""></em></li>
+                <li><b>200 ★</b><span>Sabores únicos y café</span><em><img src="img/Rewars/descubre/rewards-benefits-03.png" alt=""></em></li>
+                <li><b>300 ★ + S/15.00</b><span>Llévanos contigo a todas partes</span><em><img src="img/Rewars/descubre/rewards-benefits-04.png" alt=""></em></li>
+                <li><b>400 ★ + S/35 o S/45</b><span>Lo mejor de nosotros para ti</span><em><img src="img/Rewars/descubre/rewards-benefits-05.png" alt=""></em></li>
+              </ul>
+              <button class="plus-btn close-btn" aria-label="Volver">×</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip-card green-card" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <h3>Aprovecha los beneficios que tenemos para ti</h3>
+              <p>Beneficios exclusivos por ser parte de Starbucks Rewards.</p>
+              <div class="reward-art"><img src="img/Rewars/aprovecha/aprovecha_los_beneficios-rewards.png" alt=""></div>
+              <button class="plus-btn" aria-label="Ver beneficios">+</button>
+            </div>
+            <div class="flip-back">
+              <h3>Beneficios para miembros</h3>
+              <ul class="reward-list">
+                <li><b>Beneficios</b><span>Bebida de cumpleaños</span><em><img src="img/Rewars/aprovecha/rewards-benefits-06.png" alt=""></em></li>
+                <li><b>Beneficios</b><span>Refill de café del día o infusión</span><em><img src="img/Rewars/aprovecha/rewards-benefits-07.png" alt=""></em></li>
+                <li><b>Beneficios</b><span>Shot gratis de café</span><em><img src="img/Rewars/aprovecha/rewards-benefits-08.png" alt=""></em></li>
+                <li><b>Beneficios</b><span>Bebida gratis por comprar café</span><em><img src="img/Rewars/aprovecha/rewards-benefits-09.png" alt=""></em></li>
+              </ul>
+              <button class="plus-btn close-btn" aria-label="Volver">×</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STEPS -->
+    <section class="steps-section">
+      <div class="container steps-container">
+        <h2>Acumular estrellas es fácil</h2>
+        <div class="step-tabs" role="tablist" aria-label="Pasos para acumular estrellas">
+          <button class="step-tab active" data-step="0" role="tab">Paso 1</button>
+          <button class="step-tab" data-step="1" role="tab">Paso 2</button>
+          <button class="step-tab" data-step="2" role="tab">Paso 3</button>
+          <button class="step-tab" data-step="3" role="tab">Paso 4</button>
+        </div>
+        
+        <article class="step-panel" id="stepPanel">
+
+            <div class="step-illustration" id="stepIllustration">
+                <img
+                    src="img/Rewars/how-it-works_step-1.png"
+                    alt="Bebida y alimento favorito"
+                    id="stepImage"
+                >
+            </div>
+
+            <div class="step-copy">
+
+                <h3 id="stepTitle">
+                    TODO EMPIEZA CON TU BEBIDA FAVORITA
+                </h3>
+
+                <p id="stepText">
+                    Elige tu café, un postre o sandwich favorito
+                    en cualquier tienda Starbucks que visites.
+                </p>
+
+            </div>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- REGISTRATION CTA -->
+    <section class="signup container" id="registro">
+      <div class="signup-copy">
+            <h2>¡Starbucks Rewards te sorprende!</h2>
+            <p>Regístrate, compra tus favoritos y obtén beneficios.</p>
+            <strong>Descarga nuestra app:</strong>
+            <div ><img src="img/Rewars/starbucks_stores-qr-prod.svg" alt=""></div>
+        </div>
+        <div class="signup-photo">
+            <img src="img/Rewars/descargar-app_starbucks.jpg" alt="">
+        </div>
+    </section>
+  </main>
+
+
+  <script src="js/rewards.js"></script>
+<footer class="footer footer-compartido">
+ <div class="footer-container">
+  <div class="footer-column"><h4>Sobre Nosotros</h4>
+   <a href="nuestra-compania.html">Nuestra Compañía</a><a href="nuestro-cafe.html">Nuestro Café</a><a href="#">Starbucks Stories</a><a href="servicio-al-cliente.html">Servicio al cliente</a><a href="linea-etica.html">Línea y Ética</a></div>
+  <div class="footer-column"><h4>Nuestra Cultura</h4><a href="cultura-y-valores.html">Cultura y Valores</a><a href="trabaja-con-nosotros.html">Trabaja con Nosotros</a></div>
+  <div class="footer-column"><h4>Impacto Social</h4><a href="planeta.html">Planeta</a><a href="personas.html">Personas</a></div>
+  <div class="footer-column"><h4>Pedidos</h4><a href="pedidos-app.html">Pedidos por la APP</a><a href="menu.html">Pedidos por la Web</a></div>
+  <div class="footer-column"><h4>Políticas</h4><a href="politica-de-privacidad.html">Política de Privacidad</a><a href="terminos-y-condiciones.html">Términos y condiciones de la web, Delivery, Pick Up y Auto Starbucks</a><a href="#">Términos y condiciones de Starbucks Rewards</a><a href="#">Términos y Condiciones de Promociones</a></div>
+  <div class="footer-column"><h4>Atención al Cliente</h4><p>Teléfono Lima:<br>(01)505-0050</p><p>Teléfono Provincia:<br>(044)779-009</p><a href="https://asp402r.paperless.com.pe/DTEStarbucks/" target="_blank" rel="noopener">Comprobantes electrónicos</a></div>
+ </div>
+ <div class="footer-bottom"><div class="footer-social"><a href="https://www.facebook.com/startk.cafe" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.youtube.com/@StartkCafe" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="https://www.tiktok.com/@startkcafe" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div><div class="footer-copyright">Starbucks © Perú 2026. Todos los derechos reservados.</div><div class="footer-claims"><a href="#"><span>Libro de<br>Reclamaciones</span><img src="https://www.starbucks.pe/images/libro_de_reclamaciones-starbucks.jpg" alt="Libro de Reclamaciones"></a></div></div>
+</footer>
+<div class="stb-search-overlay" id="stbSearchOverlay" aria-hidden="true"><section class="stb-search-panel" role="dialog" aria-modal="true" aria-label="Buscar productos"><button class="stb-close-search" type="button" aria-label="Cerrar búsqueda">×</button><h2>¿Qué se te antoja hoy?</h2><label class="stb-search-input-wrap"><i class="fa-solid fa-magnifying-glass"></i><input id="stbSearchInput" type="search" placeholder="Buscar bebidas, alimentos y más..." autocomplete="off"></label><div id="stbSearchResults" class="stb-search-results"><h3>Los más buscados</h3><div class="stb-search-chips"><a href="navidad.html">Navidad</a><a href="menu.html">Bebidas</a><a href="MENUALIMENTOS.html">Alimentos</a><a href="MENUMERCH.html">Merch & Café en Grano</a><a href="MENUPACKS.html">Packs & Boxes</a></div><div class="stb-popular-list"></div></div></section></div>
+<div class="stb-mobile-overlay" id="stbMobileOverlay" aria-hidden="true"><aside class="stb-mobile-panel"><button class="stb-close-menu" type="button" aria-label="Cerrar menú">×</button><a class="stb-mobile-logo" href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="Starbucks"></a><nav><a href="menu.html">Menú</a><a href="rewards.html">Rewards</a><a href="tiendas.html">Tiendas</a></nav><a class="stb-mobile-login" href="iniciarseccion.html">Iniciar Sesión</a></aside></div>
+<script src="js/catalogo-productos.js"></script><script src="js/funciones-compartidas.js"></script>
+</body>
+
+  
+
+</html>

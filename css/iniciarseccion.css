@@ -1,0 +1,446 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    margin: 0;
+    width: 100%;
+    min-width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* escritorio */
+.selectbotton{
+    color: white ;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottondireccion{
+     display: flex;
+    background-color: rgb(30, 57, 50);
+    padding: 10px 20px;
+    border-radius: 20px;
+    justify-content: center;
+    transition: background-color 1s linear;
+    align-items: center;
+}
+
+.bottondireccion:hover{
+    display: flex;
+    background-color: rgb(54, 114, 67);
+    padding: 10px 20px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicioseccion{
+    color: white;
+    background-color:rgb(54, 114, 67);
+    padding: 10px 20px; 
+    border-radius: 20px;
+}
+
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    background-color: rgb(30, 57, 39);
+    width: 100%;
+    height: 75px;
+    padding-top: 10px;
+    flex-direction: column;
+    z-index: 1000;
+
+}
+
+.header nav{
+    display: flex;
+    align-items: center;
+}
+
+.parte1header{
+    margin-left: 30px;
+    font-size: 18px;
+    gap: 10px;
+}
+
+.parte2header{
+    display: flex;
+    margin-left: auto;
+    margin-right: 60px;
+    font-size: 18px;
+    gap: 5px;
+}
+
+
+.logo{
+   width: 60px;
+   height: 60px;
+   cursor: pointer;
+}
+
+/* telefono */
+.celular{
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    width: 100%;
+}
+
+.parte1celular{
+    font-size: 18px;
+    margin-left: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.parte2celular {
+    display: flex;
+    margin-left: auto;
+    font-size: 18px;
+    gap: 5px;
+    margin-right: 60px;
+}
+
+.parte3celular {
+    background-color: white;
+    justify-content: center;
+    padding: 10px;
+}
+
+.select{
+    color: #00754a;
+}
+
+.parte3celular a{
+    text-decoration: none;
+    align-items: center;
+    justify-content: center; 
+}
+
+/* Cuerpo */
+
+.iniciarbotton a{
+    padding: 10px;
+    font-size:20px ;
+    color: white;
+    border-radius:20px ;
+    text-decoration: none;
+}
+
+.iniciarbotton{
+    margin-top: 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.completo{
+    width: 100%;
+    background-color:rgb(36, 131, 68);
+    padding: 10px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px;
+}
+
+
+label{
+    font-size :15px ;
+    font-family:'Arial';
+}
+
+input{
+    padding: 20px;
+    width: 100%;
+    border-radius: 20px;
+}
+
+.espacingletter{
+    letter-spacing: 6px;
+}
+
+.center{
+    margin-left:28% ;
+    margin-right:28%;
+}
+
+
+.inicio{
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cuadro1{
+    background-color: #c1d3c9;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 15px;
+}
+
+h1{
+    font-size: 33px;
+    font-family:'Trebuchet MS' ;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+h2{
+    font-size: 25px;
+    font-family:'Trebuchet MS';
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 55px;
+    color: #00754a;
+}
+
+p{
+    font-size: 20px;
+    font-family: 'Trebuchet MS';
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.olvidaste {
+    margin-top: 15px;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.olvidaste a{
+    cursor: pointer;
+    color: #00754a;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.crearcuenta{   
+    cursor: pointer;
+    background-color: #c1d3c9;
+    padding: 10px;
+    border-radius: 20px ;
+    color: #065c3c;
+    border: 1px solid #065c3c;
+    margin: 6px;
+    font-size: 20px;
+    font-family: 'Trebuchet MS';
+    
+}
+
+.crearcuenta:hover{
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px ;
+    color: rgb(36, 131, 68);
+    border: 1px solid rgb(36, 131, 68);
+    font-size: 20px;
+    font-family: 'Trebuchet MS';
+}
+
+.colum a{
+    text-decoration: none;
+}
+
+.invitado {
+    margin: 6px;
+    cursor: pointer;
+    background-color:#102b19; 
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Trebuchet MS';
+}
+/* menu */
+
+.header div a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family:'Trebuchet MS' ;
+    margin-left:30px;
+    margin-bottom: 3px;
+}
+
+.car{
+    align-items: center;
+    background-color: rgb(30, 99, 57);
+    text-align: center;
+    padding-top: 100px;
+}
+/* responsive */
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: 40px;
+    margin-left: 40px;
+
+}
+
+.colum div{
+    flex: 5%;
+    max-width: 100%;
+}
+
+
+.colum{
+    vertical-align: middle;
+   
+}
+
+
+@media (min-width:200px){
+    .colum , .cuadro{
+        flex: 50%;
+        min-width: 50%;
+    }
+    .escritorio{
+        display: flex;
+        width: 100%;
+    }
+    .celular{
+        display: none;
+    }
+    .direccioncelular{
+        display: none;
+    }
+
+    .car{
+        display: none;
+    }
+
+}
+
+@media (max-width:900px){
+    .colum ,.cuadro{
+        flex: 100%;
+        max-width: 100%;
+    }
+
+    h1{
+        font-size: clamp(25px, 5vw, 33px);
+    }
+
+    p{
+        font-size: clamp(17px, 5vw, 20px);
+    }
+
+    .cuadro h2 {
+        font-size: clamp(30px, 5vw, 70px);
+    }
+
+    .cuadro p {
+        font-size: clamp(20px, 3.5vw, 20px);
+    }
+
+    .buttondorado{
+        font-size: clamp(25px, 3.5vw, 20px);
+        border-radius: 40px;
+    }
+
+    .escritorio{
+        display: none;
+    }
+
+    .logo{
+        width: 30px;
+        height: 30px;
+    }
+    .row{
+    margin-right: 0;
+    margin-left: 0;
+    }
+    
+    .celular {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        height: 60px;
+        padding: 0 20px;
+        background-color: rgb(30, 57, 39);
+        box-sizing: border-box;
+    }
+
+    .parte1celular {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-left: 10px;
+    }
+
+    .parte2celular {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-left: auto;
+        margin-right: 10px;
+    }
+
+    .direccioncelular {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        min-height: 38px;
+        background-color: rgb(255, 255, 255);
+        box-sizing: border-box;
+
+    }
+
+    .parte3celular {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .direccioncelular a,
+    .direccioncelular span {
+        color: #00754a;
+        text-decoration: none;
+        font-size: 15px;
+        margin: 0;
+    }
+
+    .inicio{
+        padding-top:0px;
+    }
+
+    .car{
+        display: flex;
+    }
+    .center{
+        margin-left:10% ;
+        margin-right:10%;
+    }
+
+}
+
+@media (max-width:700px){
+    .center{
+        margin-left:5% ;
+        margin-right:5%;
+    }
+
+    .car{
+        display: flex;
+    }
+}

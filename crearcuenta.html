@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta | Starbucks</title>
+    <link rel="stylesheet" href="css/crearcuenta.css">
+    <link rel="stylesheet" href="https://fonts.google.com/icons?selected=Material+Symbols+Outlined:arrow_back:FILL@0;wght@400;GRAD@0;opsz@24&icon.size=24&icon.color=%23e3e3e3">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+   
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/funciones-compartidas.css">
+
+<style id="starbucks-header-icon-fix">
+/* Correccion global: header fijo pegado al borde superior */
+header { margin: 0 !important; padding: 0 !important; }
+.header { position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; margin: 0 !important; z-index: 10000 !important; }
+/* Asegura que Material Symbols muestre el glifo y no su nombre */
+.material-symbols-outlined { font-family: 'Material Symbols Outlined' !important; font-weight: normal; font-style: normal; font-size: 24px; line-height: 1; letter-spacing: normal; text-transform: none; display: inline-block; white-space: nowrap; word-wrap: normal; direction: ltr; -webkit-font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased; font-feature-settings: 'liga'; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+</style>
+
+</head>
+
+<header>
+    <div class="header">
+
+        <div class="escritorio">
+            <nav class="parte1header">
+                <a href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="" class="logo"></a>
+                <a href="menu.html" class="a">Menu</a>
+                <a href="rewards.html" class="a">Rewards</a>
+                <a href="tiendas.html" class="a">Tiendas</a>
+                <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></a>
+            </nav>
+            
+            <nav class="parte2header">
+                <div class="bottondireccion">
+                <a href="" class="selectbotton" >Seleciona tu dirección</a>
+                <a href="" style="color: white;"></a>
+                </div>
+                <a href="iniciarseccion.html" class="inicioseccion">Iniciar sección</a>
+                <a href="carrito.html" style="color: white;"><span class="material-symbols-outlined">shopping_cart_checkout</span></a>
+            </nav>
+        </div>
+
+        <div class="celular">
+            <nav class="parte1celular">
+                <a href="" style="color: white;"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-680v-80h720v80H120Zm0 480v-80h720v80H120Zm0-240v-80h720v80H120Z"/></svg></a>
+                <a href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="" class="logo"></a>
+            
+            </nav>
+            <nav class="parte2celular">
+                
+                <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></a>
+                <a href="carrito.html" style="color: white;"><span class="material-symbols-outlined">shopping_cart_checkout</span></a>   
+           </nav>
+        </div > 
+        <div class="direccioncelular">
+            <nav class="parte3celular">
+            <a href="" style="color: rgb(21, 83, 37);">Selecciona tu dirección</a>
+            <span>⌄</span>
+        </nav>
+        </div>
+    </div>
+</header>
+<body>
+    <div class="car">
+    <a href="menu.html"><svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="60px" fill="#e3e3e3"><path d="m313-440 224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z"/></svg></a>
+    </div>
+    <div class="center">
+        <div class="inicio">
+            <h1>Registro</h1>
+            <h2 class="espacingletter">STARBUCKS® REWARDS</h2>
+            
+            <p>Crea una nueva cuenta Starbucks Rewards para poder ganar Estrellas con tus compras y canjearlas por tus productos favoritos</p>
+        </div>
+        <div class="formularioseparar">
+        <p class="formulario">Informacion personal</p>
+        <label for="nombre">Nombre*</label>
+        <input type="text" class="input" id="nombre" required>
+        </div>
+
+        <div class="formularioseparar">
+        <label for="Apellido">Apellido*</label>
+        <input type="password" class="input" id="Apellido" >
+        </div>
+
+        <div class="grupodniynumero">
+            <div class="colum" >
+                <label for="">Tipo de documento*</label>
+                <select id="tipoDocumento" class="tipodedocumento">
+                    <option value="value1"> DNI</option>
+                    <option value="value1"> CNI</option>
+                </select>
+            </div>
+            <div class="colum">
+                <label for="documento">Número de documento*</label>
+                <input  id="documento"  type="text" class="numerodedocumento" required>
+            </div>
+        </div>
+
+        <div class="formularioseparar">
+        <label for="celular">Celular (Opcional)</label>
+        <input type="number" class="input" id="celular" varchar(9)  required>
+        </div>
+
+        <div class="grupodniynumero">
+            <div class="colum" >
+                <label for="">Mes de cumpleaños</label>
+                <select id="mesCumple" class="tipodedocumento">
+                    <option value="value1"> Mes</option>
+                    <option value="value1"> Enero</option>
+                    <option value="value1"> Febrero</option>
+                    <option value="value1"> Marzo</option>
+                    <option value="value1"> Abril</option>
+                    <option value="value1"> Mayo</option>
+                    <option value="value1"> Junio</option>
+                    <option value="value1"> Julio</option>
+                    <option value="value1"> Agosto</option>
+                    <option value="value1"> Septiembre</option>
+                    <option value="value1"> Octubre</option>
+                    <option value="value1"> Noviembre</option>
+                    <option value="value1"> Diciembre</option>
+                </select>
+            </div>
+            <div class="colum">
+                <label for="">Día de cumpleaños</label>
+                <select id="diaCumple" class="tipodedocumento">
+                    <option value="value1"> Día</option>
+                    <option value="value1"> 1</option>
+                    <option value="value1"> 2</option>
+                    <option value="value1"> 3</option>
+                    <option value="value1"> 4</option>
+                    <option value="value1"> 5</option>
+                    <option value="value1"> 6</option>
+                    <option value="value1"> 7</option>
+                    <option value="value1"> 8</option>
+                    <option value="value1"> 9</option>
+                    <option value="value1"> 10</option>
+                    <option value="value1"> 11</option>
+                    <option value="value1"> 12</option>
+                    <option value="value1"> 13</option>
+                    <option value="value1"> 14</option>
+                    <option value="value1"> 15</option>
+                    <option value="value1"> 16</option>
+                    <option value="value1"> 17</option>
+                    <option value="value1"> 18</option>
+                    <option value="value1"> 19</option>
+                    <option value="value1"> 20</option>
+                    <option value="value1"> 21</option>
+                    <option value="value1"> 22</option>
+                    <option value="value1"> 23</option>
+                    <option value="value1"> 24</option>
+                    <option value="value1"> 25</option>
+                    <option value="value1"> 26</option>
+                    <option value="value1"> 27</option>
+                    <option value="value1"> 28</option>
+                    <option value="value1"> 29</option>
+                    <option value="value1"> 30</option>
+                    <option value="value1"> 31</option>
+        
+                </select>
+            </div>
+        </div>
+
+        <div class="formularioseparar">
+            <p class="label">Agrega la fecha de tu cumpleaños y obtendrás un cupón de bebida gratis en el mes de tu cumpleaños</p>
+        </div>
+
+        <div class="formularioseparar">
+        <p class="formulario">Seguridad de la cuenta</p>
+        <label for="">Correo electrónico</label><br>
+        <input type="text" placeholder="usuario@gmail.com" class="input">
+        </div>
+
+        <!-- crearcontraseña -->
+        <div class="mostrarcontraseña">
+
+            <div class="colum" class="formularioseparar">
+                <p class="label">Crear contraseña</p>
+                <div class="mostrarcontraseña">
+                    <div class="crear">
+                    <input type="password" id="password"
+                    placeholder="Escribe tu contraseña" class="input">
+                    
+                    </div>
+
+                    <div >
+                    <button type="button" id="verPassword" class="verPassword">
+                        👁 
+                    </button>
+                    
+                    </div>
+                </div>
+                <div class="formularioseparar">
+                    Crea una contraseña que incluya al menos :
+                </div>
+            <div> 
+              
+        </div>
+    </div>
+
+    </div>
+
+    <div class="requisitos">
+            <p id="longitud" class="tipodeletra">
+                <span class="icono" >O</span>
+                Mínimo 8 caracteres
+            </p>
+
+            <p id="mayuscula" >
+                <span class="icono ">O</span>
+                Una letra mayúscula
+            </p>
+
+            <p id="minuscula">
+                <span class="icono">O</span>
+                Una letra minúscula
+            </p>
+
+            <p id="numero" >
+                <span class="icono">O</span>
+                Un número
+            </p>
+
+            <p id="especial">
+                <span class="icono">O</span>
+                Un carácter especial
+            </p>
+    </div>
+
+    <script src="js/script.js"></script>
+
+    <div class="formularioseparar">
+        <p class="formulario">Términos y condiciones</p>
+
+        <div class="checkbotton">
+        <input type="checkbox" class="checkbox">
+        <label for="">Acepto el tratamiento de mis datos personales bajo las condiciones de la <a href="">Declaración de Políticas de Privacidad Starbucks Rewards</a> y los <a href="">Términos y Condiciones del Programa Starbucks Rewards*</a></label>
+        </div>
+
+        <div class="checkbotton">
+        <input type="checkbox" class="checkbox" style="text-align: start;">
+        <label for="">He leído y acepto los <a href="">Términos y Condiciones de la Web, Delivery, Pick Up y Auto Starbucks</a>*</label>
+        </div>
+
+        <div class="checkbotton">
+        <input type="checkbox" class="checkbox">
+        <label for="">Autorizo el envío de promociones personalizadas y ofertas especiales, así como que se me informe sobre la marca, productos y eventos de Starbucks</label>
+        </div>
+    </div>
+   
+
+<!-- final de crear contraseña -->
+
+
+    <div class="center">
+        <div class="iniciarbotton">
+            <h1 class="completo">
+                <a href="menu.html">Crear cuenta</a>
+            </h1>
+        </div>
+
+ 
+    </div>
+
+
+<footer class="footer footer-compartido">
+ <div class="footer-container">
+  <div class="footer-column"><h4>Sobre Nosotros</h4>
+   <a href="nuestra-compania.html">Nuestra Compañía</a><a href="nuestro-cafe.html">Nuestro Café</a><a href="#">Starbucks Stories</a><a href="servicio-al-cliente.html">Servicio al cliente</a><a href="linea-etica.html">Línea y Ética</a></div>
+  <div class="footer-column"><h4>Nuestra Cultura</h4><a href="cultura-y-valores.html">Cultura y Valores</a><a href="trabaja-con-nosotros.html">Trabaja con Nosotros</a></div>
+  <div class="footer-column"><h4>Impacto Social</h4><a href="planeta.html">Planeta</a><a href="personas.html">Personas</a></div>
+  <div class="footer-column"><h4>Pedidos</h4><a href="pedidos-app.html">Pedidos por la APP</a><a href="menu.html">Pedidos por la Web</a></div>
+  <div class="footer-column"><h4>Políticas</h4><a href="politica-de-privacidad.html">Política de Privacidad</a><a href="terminos-y-condiciones.html">Términos y condiciones de la web, Delivery, Pick Up y Auto Starbucks</a><a href="#">Términos y condiciones de Starbucks Rewards</a><a href="#">Términos y Condiciones de Promociones</a></div>
+  <div class="footer-column"><h4>Atención al Cliente</h4><p>Teléfono Lima:<br>(01)505-0050</p><p>Teléfono Provincia:<br>(044)779-009</p><a href="https://asp402r.paperless.com.pe/DTEStarbucks/" target="_blank" rel="noopener">Comprobantes electrónicos</a></div>
+ </div>
+ <div class="footer-bottom"><div class="footer-social"><a href="https://www.facebook.com/startk.cafe" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.youtube.com/@StartkCafe" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="https://www.tiktok.com/@startkcafe" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div><div class="footer-copyright">Starbucks © Perú 2026. Todos los derechos reservados.</div><div class="footer-claims"><a href="#"><span>Libro de<br>Reclamaciones</span><img src="https://www.starbucks.pe/images/libro_de_reclamaciones-starbucks.jpg" alt="Libro de Reclamaciones"></a></div></div>
+</footer>
+<div class="stb-search-overlay" id="stbSearchOverlay" aria-hidden="true"><section class="stb-search-panel" role="dialog" aria-modal="true" aria-label="Buscar productos"><button class="stb-close-search" type="button" aria-label="Cerrar búsqueda">×</button><h2>¿Qué se te antoja hoy?</h2><label class="stb-search-input-wrap"><i class="fa-solid fa-magnifying-glass"></i><input id="stbSearchInput" type="search" placeholder="Buscar bebidas, alimentos y más..." autocomplete="off"></label><div id="stbSearchResults" class="stb-search-results"><h3>Los más buscados</h3><div class="stb-search-chips"><a href="navidad.html">Navidad</a><a href="menu.html">Bebidas</a><a href="MENUALIMENTOS.html">Alimentos</a><a href="MENUMERCH.html">Merch & Café en Grano</a><a href="MENUPACKS.html">Packs & Boxes</a></div><div class="stb-popular-list"></div></div></section></div>
+<div class="stb-mobile-overlay" id="stbMobileOverlay" aria-hidden="true"><aside class="stb-mobile-panel"><button class="stb-close-menu" type="button" aria-label="Cerrar menú">×</button><a class="stb-mobile-logo" href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="Starbucks"></a><nav><a href="menu.html">Menú</a><a href="rewards.html">Rewards</a><a href="tiendas.html">Tiendas</a></nav><a class="stb-mobile-login" href="iniciarseccion.html">Iniciar Sesión</a></aside></div>
+<script src="js/catalogo-productos.js"></script><script src="js/funciones-compartidas.js"></script>
+</body>
+
+</html>

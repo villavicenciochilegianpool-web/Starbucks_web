@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar contraseña | Starbucks</title>
+    <link rel="stylesheet" href="css/iniciarseccion.css">
+    <style>
+        .recuperar-contenido {
+            max-width: 520px;
+            margin: 70px auto;
+            padding: 30px;
+            text-align: center;
+        }
+        .recuperar-contenido h1 { color: #006241; margin-bottom: 15px; }
+        .recuperar-contenido p { line-height: 1.6; margin-bottom: 20px; }
+        .recuperar-contenido input {
+            width: 100%; box-sizing: border-box; padding: 13px;
+            border: 1px solid #777; border-radius: 6px; margin-bottom: 15px;
+        }
+        .recuperar-contenido button {
+            padding: 12px 24px; border: 0; border-radius: 25px;
+            background: #006241; color: white; cursor: pointer; font-weight: bold;
+        }
+        .recuperar-contenido a { display: inline-block; margin-top: 20px; color: #006241; }
+        #aviso { font-size: 14px; color: #555; }
+    </style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/funciones-compartidas.css">
+
+<style id="starbucks-header-icon-fix">
+/* Correccion global: header fijo pegado al borde superior */
+header { margin: 0 !important; padding: 0 !important; }
+.header { position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; margin: 0 !important; z-index: 10000 !important; }
+/* Asegura que Material Symbols muestre el glifo y no su nombre */
+.material-symbols-outlined { font-family: 'Material Symbols Outlined' !important; font-weight: normal; font-style: normal; font-size: 24px; line-height: 1; letter-spacing: normal; text-transform: none; display: inline-block; white-space: nowrap; word-wrap: normal; direction: ltr; -webkit-font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased; font-feature-settings: 'liga'; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+</style>
+
+</head>
+<body>
+    <main class="recuperar-contenido">
+        <h1>Recuperar contraseña</h1>
+        <p>Ingresa tu correo electrónico para continuar con la recuperación de tu cuenta.</p>
+        <form id="formRecuperar">
+            <input type="email" id="correoRecuperacion" placeholder="Correo electrónico" required>
+            <button type="submit">Continuar</button>
+        </form>
+        <p id="aviso" aria-live="polite">Esta página es una demostración; no envía correos ni restablece contraseñas.</p>
+        <a href="iniciarseccion.html">Volver a iniciar sesión</a>
+    </main>
+    <script>
+        document.getElementById("formRecuperar").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("aviso").textContent =
+                "La recuperación real necesita conectarse a un sistema de autenticación.";
+        });
+    </script>
+<footer class="footer footer-compartido">
+ <div class="footer-container">
+  <div class="footer-column"><h4>Sobre Nosotros</h4>
+   <a href="nuestra-compania.html">Nuestra Compañía</a><a href="nuestro-cafe.html">Nuestro Café</a><a href="#">Starbucks Stories</a><a href="servicio-al-cliente.html">Servicio al cliente</a><a href="linea-etica.html">Línea y Ética</a></div>
+  <div class="footer-column"><h4>Nuestra Cultura</h4><a href="cultura-y-valores.html">Cultura y Valores</a><a href="trabaja-con-nosotros.html">Trabaja con Nosotros</a></div>
+  <div class="footer-column"><h4>Impacto Social</h4><a href="planeta.html">Planeta</a><a href="personas.html">Personas</a></div>
+  <div class="footer-column"><h4>Pedidos</h4><a href="pedidos-app.html">Pedidos por la APP</a><a href="menu.html">Pedidos por la Web</a></div>
+  <div class="footer-column"><h4>Políticas</h4><a href="politica-de-privacidad.html">Política de Privacidad</a><a href="terminos-y-condiciones.html">Términos y condiciones de la web, Delivery, Pick Up y Auto Starbucks</a><a href="#">Términos y condiciones de Starbucks Rewards</a><a href="#">Términos y Condiciones de Promociones</a></div>
+  <div class="footer-column"><h4>Atención al Cliente</h4><p>Teléfono Lima:<br>(01)505-0050</p><p>Teléfono Provincia:<br>(044)779-009</p><a href="https://asp402r.paperless.com.pe/DTEStarbucks/" target="_blank" rel="noopener">Comprobantes electrónicos</a></div>
+ </div>
+ <div class="footer-bottom"><div class="footer-social"><a href="https://www.facebook.com/startk.cafe" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.youtube.com/@StartkCafe" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="https://www.tiktok.com/@startkcafe" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div><div class="footer-copyright">Starbucks © Perú 2026. Todos los derechos reservados.</div><div class="footer-claims"><a href="#"><span>Libro de<br>Reclamaciones</span><img src="https://www.starbucks.pe/images/libro_de_reclamaciones-starbucks.jpg" alt="Libro de Reclamaciones"></a></div></div>
+</footer>
+<div class="stb-search-overlay" id="stbSearchOverlay" aria-hidden="true"><section class="stb-search-panel" role="dialog" aria-modal="true" aria-label="Buscar productos"><button class="stb-close-search" type="button" aria-label="Cerrar búsqueda">×</button><h2>¿Qué se te antoja hoy?</h2><label class="stb-search-input-wrap"><i class="fa-solid fa-magnifying-glass"></i><input id="stbSearchInput" type="search" placeholder="Buscar bebidas, alimentos y más..." autocomplete="off"></label><div id="stbSearchResults" class="stb-search-results"><h3>Los más buscados</h3><div class="stb-search-chips"><a href="navidad.html">Navidad</a><a href="menu.html">Bebidas</a><a href="MENUALIMENTOS.html">Alimentos</a><a href="MENUMERCH.html">Merch & Café en Grano</a><a href="MENUPACKS.html">Packs & Boxes</a></div><div class="stb-popular-list"></div></div></section></div>
+<div class="stb-mobile-overlay" id="stbMobileOverlay" aria-hidden="true"><aside class="stb-mobile-panel"><button class="stb-close-menu" type="button" aria-label="Cerrar menú">×</button><a class="stb-mobile-logo" href="index.html"><img src="img/LOGO/starbucks-siren-logo-tm.svg" alt="Starbucks"></a><nav><a href="menu.html">Menú</a><a href="rewards.html">Rewards</a><a href="tiendas.html">Tiendas</a></nav><a class="stb-mobile-login" href="iniciarseccion.html">Iniciar Sesión</a></aside></div>
+<script src="js/catalogo-productos.js"></script><script src="js/funciones-compartidas.js"></script>
+</body>
+</html>

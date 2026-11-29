@@ -1,0 +1,136 @@
+
+.delivery-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.48);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+.delivery-modal {
+    width: 608px;
+    max-width: calc(100% - 30px);
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px 13px 13px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* ENCABEZADO */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.modal-header h3 {
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+}
+
+.close-modal {
+    border: none;
+    background: transparent;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* OPCIONES DE ENTREGA */
+.delivery-options {
+    display: flex;
+    position: relative;
+    border: 1px solid #d1d8d5;
+    border-radius: 25px;
+    padding: 5px;
+    height: 46px;
+    margin-bottom: 13px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+
+.delivery-options {
+    display: flex;
+    position: relative;
+    border: 1px solid #d1d8d5;
+    border-radius: 25px;
+    padding: 5px;
+    height: 46px;
+    margin-bottom: 13px;
+    background: #fff;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.delivery-option {
+    flex: 1;
+    position: relative;
+    z-index: 2;
+    border: none;
+    border-radius: 20px;
+    background: transparent;
+    color: #777;
+    cursor: pointer;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.delivery-option.active {
+    color: white;
+    font-weight: bold;
+}
+
+/* Indicador verde */
+.delivery-options::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    bottom: 5px;
+    left: 5px;
+    width: calc(50% - 5px);
+    background: #006341;
+    border-radius: 20px;
+    transition: left 0.3s ease;
+}
+
+.delivery-options.pickup::before {
+    left: calc(50%);
+}
+
+/* CAMPO DE DIRECCIÓN */
+.address-container {
+    display: flex;
+    align-items: center;
+    height: 45px;
+    border: 1px solid #d1d8d5;
+    border-radius: 7px;
+    padding: 0 14px;
+    gap: 10px;
+}
+
+.address-container input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .delivery-modal {
+        width: calc(100% - 30px);
+    }
+}
+
+@media (max-width: 600px) {
+    .delivery-modal {
+        width: calc(100% - 30px);
+    }
+}

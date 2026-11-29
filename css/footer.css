@@ -1,0 +1,210 @@
+
+/* FOOTER GENERAL */
+.footer {
+    width: 100%;
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+    padding: 21px 0 15px;
+}
+
+/* CONTENEDOR DE LAS COLUMNAS */
+.footer-container {
+    width: min(1280px, calc(100% - 64px));
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 22px 0 25px;
+    border-top: 1px solid #d0d5d5;
+
+    display: grid;
+    grid-template-columns: 1.15fr 1.15fr 0.95fr 1fr 1.2fr 1.15fr;
+    column-gap: clamp(18px, 2.2vw, 34px);
+}
+
+/* COLUMNAS */
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* TÍTULOS */
+.footer-column h4 {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 20px;
+    white-space: nowrap;
+}
+
+/* ENLACES */
+.footer-column a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0 0 20px;
+    text-align: left;
+    transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #00754a;
+}
+
+/* TEXTOS DE ATENCIÓN */
+.footer-column p {
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0 0 20px;
+    text-align: left;
+}
+
+/* PARTE INFERIOR */
+.footer-bottom {
+    max-width: 986px;
+    margin: 0 auto;
+    padding-top: 19px;
+    border-top: 1px solid #d0d5d5;
+
+    position: relative;
+    min-height: 85px;
+}
+
+/* REDES SOCIALES */
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-bottom: 25px;
+}
+
+.footer-social a {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #000000;
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    font-size: 15px;
+    transition: background 0.3s ease;
+}
+
+.footer-social a:hover {
+    background-color: #00754a;
+}
+
+/* DERECHOS RESERVADOS */
+.footer-copyright {
+    font-size: 10px;
+    color: #111111;
+}
+
+/* LIBRO DE RECLAMACIONES */
+.footer-claims {
+    position: absolute;
+    right: 0;
+    top: 17px;
+    text-align: center;
+}
+
+.footer-claims a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+}
+
+.footer-claims span {
+    color: #009fe3;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: bold;
+}
+
+.footer-claims img {
+    width: 105px;
+    height: 48px;
+    object-fit: contain;
+    margin-top: 4px;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 1000px) {
+    .footer-container,
+    .footer-bottom {
+        width: 90%;
+        max-width: 900px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        column-gap: 28px;
+        row-gap: 28px;
+    }
+}
+
+/* RESPONSIVE CELULAR */
+@media (max-width: 650px) {
+    .footer {
+        padding-top: 15px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 20px;
+        row-gap: 25px;
+        padding-top: 20px;
+    }
+
+    .footer-column h4 {
+        font-size: 13px;
+        margin-bottom: 15px;
+        white-space: normal;
+    }
+
+    .footer-column a,
+    .footer-column p {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .footer-bottom {
+        padding-top: 20px;
+        padding-bottom: 100px;
+    }
+
+    .footer-social {
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .footer-claims {
+        top: auto;
+        bottom: 5px;
+        right: 0;
+    }
+
+    .footer-copyright {
+        font-size: 9px;
+        max-width: 65%;
+    }
+}
+
+.footer-social a:hover{transform:translateY(-2px)}
+.footer-social a[aria-label="YouTube"]{background:#000}
+.footer-social a[aria-label="Facebook"]{background:#000}
+.footer-social a[aria-label="TikTok"]{background:#000}
+.footer-compartido{margin-top:40px}
+
+/* Páginas informativas: navegación y contenido */
+.footer-column a { white-space: normal; }
+.footer-container { align-items: start; }
+.footer-bottom { width: min(1280px, calc(100% - 64px)); max-width: 1280px; }
+.footer-column a:focus-visible { outline: 2px solid #00754a; outline-offset: 3px; }
+@media (max-width: 650px) { .footer-bottom { width: 90%; } }
